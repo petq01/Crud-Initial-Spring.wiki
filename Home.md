@@ -55,6 +55,6 @@ git branch -d <local branch>	---------	deletes a local branch
 
 git remote -v                    ---------          lookup remote 
 
- git remote set-url origin https://github.com/petq01/Crud-Initial-Spring/  	---------	 set new remote url
+ git remote set-url origin [URL:]  	---------	 set new remote url
  
  git push -f origin master		---------		push to existing repository
