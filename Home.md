@@ -66,22 +66,22 @@ how to make a git repository
 
 
 
-----
-git checkout {root master}
-git fetch
-git pull origin 2016-07
-git checkout {our branch}
- git rebase 2016-07
- git push origin -f freemaker-refactoring
- 
-----
-when in current branch rebasing
-git commit locally
-git fetch
-git rebase 
---remove conflicts
-git add . !!
-git rebase --continue
-git add . !!
-git log
-git push -f origin {branch} // when in conflict
+` ----`
+` git checkout {root master}`
+` git fetch`
+` git pull origin 2016-07`
+` git checkout {our branch}`
+`  git rebase 2016-07`
+`  git push origin -f freemaker-refactoring`
+`  `
+` ----`
+` when in current branch rebasing`
+` git commit locally`
+` git fetch`
+` git rebase `
+` --remove conflicts`
+` git add . !!`
+` git rebase --continue`
+` git add . !!`
+` git log`
+` git push -f origin {branch} // when in conflict`
